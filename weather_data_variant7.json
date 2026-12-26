@@ -1,0 +1,32 @@
+[
+    {
+        "day": "День 1",
+        "precipitation_mm": 14.0,
+        "temperature_c": 3.5,
+        "precipitation_type": "Дощ"
+    },
+    {
+        "day": "День 2",
+        "precipitation_mm": 6.2,
+        "temperature_c": -1.0,
+        "precipitation_type": "Сніг"
+    },
+    {
+        "day": "День 3",
+        "precipitation_mm": 0.0,
+        "temperature_c": 2.0,
+        "precipitation_type": "Дощ"
+    },
+    {
+        "day": "День 4",
+        "precipitation_mm": 11.5,
+        "temperature_c": -3.2,
+        "precipitation_type": "Сніг"
+    },
+    {
+        "day": "День 5",
+        "precipitation_mm": 8.0,
+        "temperature_c": 0.5,
+        "precipitation_type": "Дощ"
+    }
+]

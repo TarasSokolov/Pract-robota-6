@@ -1,0 +1,23 @@
+{
+    "student": "Соколов Тарас",
+    "group": "КН-57-6",
+    "variant": 7,
+    "source_file": "weather_data_variant7.json",
+    "search_field": "precipitation_mm",
+    "search_query": "10",
+    "matches_count": 2,
+    "results": [
+        {
+            "day": "День 1",
+            "precipitation_mm": 14.0,
+            "temperature_c": 3.5,
+            "precipitation_type": "Дощ"
+        },
+        {
+            "day": "День 4",
+            "precipitation_mm": 11.5,
+            "temperature_c": -3.2,
+            "precipitation_type": "Сніг"
+        }
+    ]
+}
